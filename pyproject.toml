@@ -7,7 +7,9 @@ authors = [
     { name = "MohammadEhsan Akhavanpour", email = "akhavanpour.ehsan@gmail.com" }
 ]
 requires-python = ">=3.9"
-dependencies = []
+dependencies = [
+    "pandas>=2.3.3",
+]
 
 [project.scripts]
 applied-ml-pipeline = "applied_ml_pipeline:main"
