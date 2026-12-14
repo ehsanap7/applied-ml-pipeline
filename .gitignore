@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Reference course code (ported section by section, never committed as-is)
+source/
+
+# ML artifacts and data
+mlruns/
+mlartifacts/
+extracted_data/
+data/*.zip
+*.pkl
+*.joblib
+
+# Private local files
+*.local.md
+*.local.json
+.claude/settings.local.json
+.claude/hooks/*.local.sh
