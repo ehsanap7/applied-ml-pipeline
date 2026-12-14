@@ -59,8 +59,8 @@ None yet.
 ## Code standards
 
 - Small, single-purpose functions with type hints on parameters and return values.
-- One short docstring line per module, class and function; no comments inside functions unless
-  the logic is genuinely tricky.
+- Minimal comments: a one-line docstring only when it adds something the name does not say;
+  no docstrings that restate the name, no comments inside functions unless the logic is tricky.
 - Design patterns only when they solve a real problem.
 - `logging` in library code; `print` only for CLI output.
 - Configuration over hard-coding (paths, parameters, URLs from config or env vars).
