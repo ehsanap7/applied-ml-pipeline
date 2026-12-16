@@ -8,7 +8,9 @@ authors = [
 ]
 requires-python = ">=3.9"
 dependencies = [
+    "matplotlib>=3.9.4",
     "pandas>=2.3.3",
+    "seaborn>=0.13.2",
 ]
 
 [project.scripts]
@@ -44,4 +46,5 @@ docstring-code-format = true
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning:matplotlib.*"]
 addopts = ["-ra", "--strict-markers", "--strict-config"]
