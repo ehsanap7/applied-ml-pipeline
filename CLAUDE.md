@@ -98,8 +98,10 @@ Never mention AI tools or assistants in commits, PRs, issues, code, comments, or
 
 - Default branch is `master`.
 - uv for env and dependencies, ruff for lint and format, pytest for tests.
+- Python 3.12: newest version supported by ZenML, MLflow and scikit-learn together.
+- pandas pinned below 3 so the course code keeps its behavior (pandas 3 changes text dtypes).
+- Third-party deprecation warnings are filtered in pytest by exact message and source module only.
 
 ## Open decisions
 
-- Python 3.9 is pinned, but current ZenML releases need Python 3.10+. Decide before the first
-  section that adds ZenML.
+None.
