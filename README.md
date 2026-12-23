@@ -9,7 +9,7 @@ feature engineering, outlier detection, model building, evaluation, and deployme
 
 ## Requirements
 
-- Python 3.9 (see `.python-version`)
+- Python 3.12 (see `.python-version`)
 - [uv](https://docs.astral.sh/uv/)
 
 ## Setup
