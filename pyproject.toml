@@ -39,6 +39,9 @@ extend-exclude = ["source"]
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "B", "UP", "SIM", "N", "RUF"]
 
+[tool.ruff.lint.pep8-naming]
+extend-ignore-names = ["X", "X_*"]
+
 [tool.ruff.lint.isort]
 known-first-party = ["applied_ml_pipeline"]
 
